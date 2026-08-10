@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SoWork 桌面 AI 智能助手。深度集成全栈智能能力，一键召唤智能专家团队，为用户提供随时在线、随处可用、随叫随到的智能工作伙伴。"
+    />
+    <title>SoWork｜桌面 AI 智能助手</title>
+    <link rel="icon" type="image/webp" href="./assets/sowork-footer.webp" />
+    <link rel="stylesheet" href="./sowork-demo.css?v=20260810-1512" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a
+        class="senseaudio-logo"
+        href="../index.html"
+        aria-label="返回 SenseAudio 首页 Demo"
+        title="返回 SenseAudio 首页 Demo"
+      >
+        <img src="./assets/senseaudio-logo.svg" alt="SenseAudio" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="../index.html#creation">创作台</a>
+        <a href="../index.html#creation">API平台</a>
+        <a href="../index.html#creation">S-Agent</a>
+        <a href="../index.html#sdesign-home">S-Design</a>
+        <a class="current" href="#top">SoWork</a>
+        <a href="../index.html#products">Token Plan</a>
+        <a href="../index.html#footer">文档中心</a>
+      </nav>
+
+      <a class="login-button" href="../index.html#products">立即登录</a>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <h1><strong>SoWork</strong><span>桌面 AI 智能助手</span></h1>
+          <p>深度集成全栈智能能力，一键召唤智能专家团队，<br />为用户提供随时在线、随处可用、随叫随到的智能工作伙伴。</p>
+          <div class="download-actions" aria-label="SoWork 下载">
+            <button class="download-button" type="button">
+              <span class="apple-icon" aria-hidden="true"></span>
+              <span>下载 Mac Apple芯片</span>
+            </button>
+            <button class="download-button" type="button">
+              <span class="windows-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+              <span>下载 Windows版</span>
+            </button>
+          </div>
+        </div>
+
+        <figure
+          class="hero-product hero-product-video-shell reveal reveal-scale"
+          aria-label="SoWork Agent 真实会话循环演示"
+        >
+          <video
+            class="hero-product-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="./assets/sowork-agent-conversation-showcase-poster.png"
+          >
+            <source src="./assets/sowork-agent-conversation-showcase.webm" type="video/webm" />
+            <source src="./assets/sowork-agent-conversation-showcase.mp4" type="video/mp4" />
+            <img
+              src="./assets/sowork-agent-conversation-showcase-poster.png"
+              alt="SoWork Agent 真实会话演示首帧"
+            />
+          </video>
+          <div class="hero-video-status" aria-hidden="true">
+            <span class="is-active"></span><span></span><span></span>
+          </div>
+        </figure>
+      </section>
+
+      <section class="experts product-section" id="experts">
+        <div class="section-heading centered reveal reveal-up">
+          <p class="section-label">AI Expert Team</p>
+          <h2>一键召唤专属 AI 团队</h2>
+          <p class="section-description">
+            200+ Agent 专家，按照真实企业场景组织。<br />
+            15 个 AI 部门，时刻准备为你开工
+          </p>
+        </div>
+
+        <figure class="brochure-module reveal reveal-scale">
+          <img
+            src="./assets/expert-team.png"
+            alt="SoWork 专属资产，智慧引擎——AI 专家团介绍"
+          />
+        </figure>
+      </section>
+
+      <section class="sdesign product-section" id="sdesign">
+        <div class="sdesign-inner">
+          <figure class="sdesign-visual reveal reveal-left">
+            <img
+              src="./assets/sdesign-capabilities.png"
+              alt="S-Design 支持 PPT、网页、移动端、数据看板、海报、摄影、动效、产品、品牌、插画和字体排版设计"
+            />
+          </figure>
+
+          <div class="sdesign-copy reveal reveal-right">
+            <p class="section-label">S-Design</p>
+            <h2>集成一站式 AI 设计平台</h2>
+            <p>
+              面向企业日常高频内容生产场景，用自然语言驱动完整设计流程。它不只是生成一张图，而是承接从需求理解、内容组织、视觉生成到文件交付的全链路设计任务。内置幻灯片、网页、海报等多种模版，可一键做同款。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="remote product-section" id="remote">
+        <div class="remote-inner">
+          <div class="remote-copy reveal reveal-left">
+            <p class="section-label">Remote Control</p>
+            <h2>随时随地 <span>·</span> 远程控制</h2>
+            <p class="remote-lead">
+              不必守在电脑前，SoWork 将 AI 无缝延伸至每一个聊天窗口，在微信、飞书、钉钉或 QQ 中即可随时调度多个 AI Agent，让任务后台执行、结果实时送达。
+            </p>
+          </div>
+
+          <figure class="remote-visual reveal reveal-right">
+            <img
+              src="./assets/remote-control.webp"
+              alt="SoWork 通过微信、飞书、钉钉和 QQ 远程调度 AI Agent"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="legacy-feature product-section speech-section" id="voice">
+        <div class="feature-title reveal reveal-up">
+          <p>Speech-to-Text</p>
+          <h2>精准识别 <span>·</span> 开口即指令</h2>
+          <p class="feature-subtitle">最好的输入方式，是让你忘记输入这件事</p>
+        </div>
+
+        <div class="speech-grid">
+          <figure class="reveal reveal-card"><img src="./assets/voice-smart.webp" alt="智能处理" /></figure>
+          <figure class="reveal reveal-card"><img src="./assets/voice-languages.webp" alt="多种语言" /></figure>
+          <figure class="reveal reveal-card"><img src="./assets/voice-speed.webp" alt="4倍提效" /></figure>
+        </div>
+      </section>
+
+      <section class="legacy-feature product-section rewrite-section">
+        <div class="feature-title reveal reveal-up">
+          <p>Speech-to-Rewrite</p>
+          <h2>语音交互 <span>·</span> 说完即执行</h2>
+          <p class="feature-subtitle">告别复杂指令，用对话重塑你的内容</p>
+        </div>
+
+        <div class="rewrite-grid">
+          <figure class="reveal reveal-card"><img src="./assets/rewrite.webp" alt="语音交互与内容改写" /></figure>
+          <figure class="reveal reveal-card"><img src="./assets/translate.webp" alt="即时翻译" /></figure>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="./assets/sowork-footer.webp" alt="SoWork logo" />
+          <div>
+            <p>商汤输入法 SoWork</p>
+            <span>听见你的声音，构建你的 AI 大脑</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402335908">
+            <img src="./assets/guohui.webp" alt="国徽图标" />
+            沪公网安备 31010402335908 号
+          </a>
+          <a href="https://beian.miit.gov.cn/#/Integrated/index">沪 ICP 备 2022034816 号-35</a>
+          <a href="https://docs.senseaudio.cn/guides/agreement/policy">隐私政策</a>
+          <a href="https://docs.senseaudio.cn/guides/agreement/user">用户协议</a>
+        </div>
+      </div>
+      <p class="copyright">© 2014-2026 Sensetime. All Rights Reserved. 上海禹幻科技有限公司</p>
+    </footer>
+
+    <script src="./sowork-demo.js"></script>
+  </body>
+</html>
